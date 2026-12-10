@@ -1,5 +1,5 @@
 appnope==1.0.0
-astropy==8.0.3
+astropy==6.1.7
 astropy-iers-data==0.2026.12.7.0.34.41
 asttokens==3.0.2
 comm==0.2.3
